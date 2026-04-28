@@ -1,0 +1,41 @@
+{
+  "name": "charite",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^16.0.10",
+    "nodemailer": "^7.0.11",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "react-intersection-observer": "^10.0.0",
+    "react-paginate": "^8.3.0",
+    "react-player": "^3.4.0",
+    "react-responsive-modal": "^7.1.0",
+    "react-slick": "^0.31.0",
+    "react-toastify": "^11.0.5",
+    "react-use": "^17.6.0",
+    "sass": "^1.96.0",
+    "slick-carousel": "^1.8.1",
+    "swiper": "^12.0.3",
+    "yet-another-react-lightbox": "^3.27.0"
+  },
+  "devDependencies": {
+    "@types/imagesloaded": "^4.1.7",
+    "@types/node": "^20.19.27",
+    "@types/nodemailer": "^7.0.4",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@types/react-modal-video": "^1.2.3",
+    "@types/react-responsive-masonry": "^2.7.0",
+    "@types/react-slick": "^0.23.13",
+    "eslint": "^9.39.2",
+    "eslint-config-next": "^16.0.10",
+    "typescript": "^5.9.3"
+  }
+}
